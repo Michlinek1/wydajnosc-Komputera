@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="PL-pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script defer src = "script.js"></script>
+    <link rel = 'stylesheet' href = 'style.css'>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <h1>Monitorowanie Zasobów Systemu</h1>
+    <section>
+        <div>
+            <canvas id="myChart"></canvas>
+            <h1 id = 'arrowRight'>→</h1>
+            <h1 id = 'arrowLeft'>←</h1>
+            <button id="download" onclick="downloadCSV(event)">Ściągnij CSV</button>
+            <button id="downloadJson" onclick="downloadJSON(event)">Ściągnij JSON</button>
+            <input type="number" id="sekundy" placeholder="Sekundy" min="1" />
+        </div>
+    </section>
+</body>
+</html>

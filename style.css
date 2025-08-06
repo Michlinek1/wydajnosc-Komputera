@@ -1,0 +1,93 @@
+* {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+body {
+    background-color: #f4f7f6;
+    color: #333;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+  }
+  
+h1 {
+    text-align: center;
+    color: #333;
+    font-size: 2.5em;
+    margin-bottom: 20px;
+  }
+  
+  /* Stylowanie wykresu */
+#myChart {
+    width: 80%;
+    max-width: 800px;
+    height: 400px;
+    border-radius: 10px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    margin-bottom: 30px;
+  }
+#arrowLeft, #arrowRight {
+    font-size: 3em;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%); 
+    cursor: pointer;
+  }
+  
+#arrowLeft {
+    left: 25%;
+  }
+  
+#arrowRight {
+    right: 25%;
+  }  
+div {
+    text-align: center;
+  }
+  
+button {
+    background-color: #009900;
+    color: white;
+    font-size: 1.1em;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    margin: 10px;
+  }
+  
+button:hover {
+    background-color: #45a049;
+  }
+  
+input[type="number"] {
+    padding: 10px;
+    margin: 10px;
+    font-size: 1.2em;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    width: 150px;
+    text-align: center;
+  }
+  
+input[type="number"]:focus {
+    outline: none;
+    border-color: #4CAF50;
+    box-shadow: 0 0 8px rgba(76, 175, 80, 0.4);
+  }
+  
+section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin-top: 20px;
+  }
